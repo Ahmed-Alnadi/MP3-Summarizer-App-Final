@@ -1,0 +1,5 @@
+{
+  "name": "AI Audio Summarizer",
+  "description": "An application that transcribes an MP3 audio file and then generates a concise summary using the Gemini API.",
+  "requestFramePermissions": []
+}
