@@ -1,10 +1,11 @@
 
 
-This contains everything you need to run your app locally.
+Hey welcome to my nice app
 
-## Run Locally
 
-**Prerequisites:**  Node.js
+ Run Locally
+
+You need  Node.js
 
 
 1. Install dependencies:
